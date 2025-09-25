@@ -1,0 +1,5 @@
+# sample configuration
+data_path: data/housing.csv
+target_column: price
+test_size: 0.2
+random_state: 42
